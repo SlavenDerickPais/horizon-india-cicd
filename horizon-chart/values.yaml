@@ -1,0 +1,27 @@
+backend:
+  replicaCount: 2
+  image:
+    repository: slavenderick/horizon-backend
+    tag: latest
+    pullPolicy: IfNotPresent
+  service:
+    type: ClusterIP
+    port: 3001
+
+frontend:
+  replicaCount: 1
+  image:
+    repository: slavenderick/horizon-frontend
+    tag: latest
+    pullPolicy: IfNotPresent
+  service:
+    type: NodePort
+    port: 80
+    nodePort: 30090
+
+config:
+  APP_ENV: "kubernetes"
+  PORT: "3001"
+
+secret:
+  DEMO_API_KEY: "horizon-demo-key-2026"

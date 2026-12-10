@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="skyHampi" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="55%" stop-color="#c2410c"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#78350f"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#skyHampi)"/>
+  <circle cx="620" cy="145" r="58" fill="#fde68a" opacity="0.9"/>
+  <path d="M0 360 Q140 270 280 340 T560 320 T800 350 L800 500 L0 500 Z" fill="#451a03"/>
+  <ellipse cx="140" cy="365" rx="75" ry="42" fill="#78350f"/>
+  <ellipse cx="670" cy="355" rx="90" ry="48" fill="#572508"/>
+  <!-- Temple Gopuram Silhouette -->
+  <polygon points="340,360 400,150 460,360" fill="url(#stone)"/>
+  <rect x="355" y="290" width="90" height="70" fill="#92400e"/>
+  <rect x="370" y="240" width="60" height="50" fill="#b45309"/>
+  <rect x="385" y="195" width="30" height="45" fill="#d97706"/>
+  <rect x="388" y="315" width="24" height="45" fill="#291203"/>
+  <!-- Stone Chariot Wheels -->
+  <circle cx="290" cy="370" r="24" fill="none" stroke="#f59e0b" stroke-width="6"/>
+  <circle cx="510" cy="370" r="24" fill="none" stroke="#f59e0b" stroke-width="6"/>
+  <rect x="0" y="405" width="800" height="95" fill="#1c0d02" opacity="0.85"/>
+  <text x="40" y="460" fill="#fef3c7" font-family="system-ui, sans-serif" font-size="24" font-weight="700">HAMPI · VIJAYANAGARA HERITAGE</text>
+</svg>

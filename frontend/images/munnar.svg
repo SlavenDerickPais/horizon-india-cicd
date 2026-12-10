@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="skyMunnar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#065f46"/>
+      <stop offset="100%" stop-color="#6ee7b7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#skyMunnar)"/>
+  <circle cx="190" cy="120" r="46" fill="#ecfdf5" opacity="0.85"/>
+  <path d="M0 280 Q180 180 390 260 T800 230 L800 500 L0 500 Z" fill="#064e3b"/>
+  <path d="M0 330 Q220 250 470 320 T800 290 L800 500 L0 500 Z" fill="#047857"/>
+  <path d="M0 385 Q240 320 520 375 T800 350 L800 500 L0 500 Z" fill="#059669"/>
+  <path d="M0 430 Q300 390 600 425 T800 410 L800 500 L0 500 Z" fill="#022c22"/>
+  <!-- Mist bands -->
+  <ellipse cx="420" cy="285" rx="280" ry="18" fill="#d1fae5" opacity="0.28"/>
+  <ellipse cx="240" cy="345" rx="210" ry="14" fill="#d1fae5" opacity="0.22"/>
+  <text x="40" y="465" fill="#ecfdf5" font-family="system-ui, sans-serif" font-size="24" font-weight="700">MUNNAR · WESTERN GHATS TEA VALLEYS</text>
+</svg>

@@ -1,0 +1,17 @@
+services:
+  backend:
+    build: ./backend
+    container_name: horizon-backend
+    environment:
+      - PORT=3001
+      - APP_ENV=docker-compose
+    ports:
+      - "3001:3001"
+
+  frontend:
+    build: ./frontend
+    container_name: horizon-frontend
+    ports:
+      - "8081:80"
+    depends_on:
+      - backend

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Horizon India — Curated Journeys</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar-wrap">
+    <nav class="navbar">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">HI</span>
+        <span>
+          <strong>HorizonIndia</strong>
+          <small>CURATED ESCAPES</small>
+        </span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="#destinations">Destinations</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="#about">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <span id="api-status" class="api-pill" title="Backend API status">API: Checking...</span>
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme">☀️</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <span class="hero-pill">Incredible India · Curated Journeys for 2026</span>
+        <h1>Discover the Majestic Soul of <em>India</em></h1>
+        <p>
+          From the ancient stone chariots of Hampi to emerald tea estates in Munnar
+          and turquoise Andaman lagoons. Crafting memories that endure for a lifetime.
+        </p>
+        <div class="hero-search">
+          <div class="search-field">
+            <label for="filter-region">DESTINATION</label>
+            <select id="filter-region">
+              <option value="all">All Top Regions</option>
+              <option value="heritage">Heritage &amp; Culture</option>
+              <option value="nature">Nature &amp; Hills</option>
+              <option value="beach">Coastal &amp; Islands</option>
+            </select>
+          </div>
+          <div class="search-field">
+            <label for="search-keyword">KEYWORD</label>
+            <input id="search-keyword" type="text" placeholder="Hampi, Munnar, Reef..." />
+          </div>
+          <a href="#destinations" class="btn-primary" id="hero-explore-btn">Explore →</a>
+        </div>
+        <div class="hero-badges">
+          <span>★ 4.9 / 5 from 14,000+ Explorers</span>
+          <span>42 UNESCO World Heritage Sites</span>
+          <span>100% Handpicked Curations</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="destinations" class="section">
+      <div class="section-header">
+        <h2>Popular Destinations</h2>
+        <p>Explore iconic landscapes and cultural treasures across India</p>
+      </div>
+
+      <div class="filter-tabs" role="tablist">
+        <button class="tab-btn active" data-category="all">All Journeys</button>
+        <button class="tab-btn" data-category="heritage">Heritage &amp; Culture</button>
+        <button class="tab-btn" data-category="nature">Nature &amp; Hills</button>
+        <button class="tab-btn" data-category="beach">Coastal Escapes</button>
+      </div>
+
+      <div id="destinations-grid" class="cards-grid"></div>
+    </section>
+
+    <section id="about" class="section about-section">
+      <div class="about-grid">
+        <div>
+          <h2>Why Travel With Horizon India?</h2>
+          <p>
+            We curate authentic, sustainable travel experiences across India. From UNESCO
+            heritage walks to serene mountain homestays and island explorations, every
+            itinerary is thoughtfully planned.
+          </p>
+          <div class="stats-row">
+            <div class="stat-box">
+              <strong>500+</strong>
+              <span>Destinations</span>
+            </div>
+            <div class="stat-box">
+              <strong>14,000+</strong>
+              <span>Happy Travelers</span>
+            </div>
+            <div class="stat-box">
+              <strong>60+</strong>
+              <span>Curated Tours</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual">
+          <img src="images/munnar.svg" alt="Munnar tea valleys" />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Horizon India Explorer · Automated CI/CD Web App (Lab 7)</p>
+  </footer>
+
+  <script src="scripts/script.js"></script>
+</body>
+</html>

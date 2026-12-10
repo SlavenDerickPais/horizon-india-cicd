@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — Horizon India</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar-wrap">
+    <nav class="navbar">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">HI</span>
+        <span>
+          <strong>HorizonIndia</strong>
+          <small>CURATED ESCAPES</small>
+        </span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="index.html#destinations">Destinations</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="index.html#about">About</a>
+        <a href="contact.html" class="active">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme">☀️</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <h1>Get In Touch</h1>
+      <p>Plan your next journey with our travel specialists</p>
+    </section>
+
+    <section class="section">
+      <div class="contact-layout">
+        <div class="contact-info">
+          <h2>Contact Information</h2>
+          <p>Reach out through any of these channels and our team will respond promptly.</p>
+          <div class="info-card">
+            <strong>Office</strong>
+            <span>42 Brigade Road, Bengaluru, Karnataka 560001</span>
+          </div>
+          <div class="info-card">
+            <strong>Phone</strong>
+            <span>+91 80 4123 7890</span>
+          </div>
+          <div class="info-card">
+            <strong>Email</strong>
+            <span>hello@horizonindia.example</span>
+          </div>
+          <div class="info-card">
+            <strong>Working Hours</strong>
+            <span>Mon – Sat: 9:00 AM – 7:00 PM IST</span>
+          </div>
+        </div>
+
+        <form id="contact-form" class="contact-form">
+          <h2>Send Us a Message</h2>
+          <label>
+            Full Name
+            <input type="text" id="contact-name" placeholder="Your full name" required />
+          </label>
+          <label>
+            Email Address
+            <input type="email" id="contact-email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            Subject
+            <select id="contact-subject">
+              <option value="Custom Itinerary">Custom Itinerary</option>
+              <option value="Group Booking">Group Booking</option>
+              <option value="General Inquiry">General Inquiry</option>
+            </select>
+          </label>
+          <label>
+            Message
+            <textarea id="contact-message" rows="4" placeholder="Tell us about your trip..." required></textarea>
+          </label>
+          <button type="submit" class="btn-primary">Send Message →</button>
+          <p id="contact-feedback" class="form-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Horizon India Explorer · Automated CI/CD Web App (Lab 7)</p>
+  </footer>
+
+  <script src="scripts/script.js"></script>
+</body>
+</html>

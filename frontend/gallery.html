@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Photo Gallery — Horizon India</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar-wrap">
+    <nav class="navbar">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">HI</span>
+        <span>
+          <strong>HorizonIndia</strong>
+          <small>CURATED ESCAPES</small>
+        </span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="index.html#destinations">Destinations</a>
+        <a href="gallery.html" class="active">Gallery</a>
+        <a href="index.html#about">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme">☀️</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <h1>Photo Gallery</h1>
+      <p>A visual journey through the diverse landscapes of India</p>
+    </section>
+
+    <section class="section">
+      <div class="filter-tabs">
+        <button class="tab-btn active" data-gallery-filter="all">All</button>
+        <button class="tab-btn" data-gallery-filter="heritage">Heritage</button>
+        <button class="tab-btn" data-gallery-filter="nature">Nature</button>
+        <button class="tab-btn" data-gallery-filter="beach">Beach</button>
+      </div>
+
+      <div id="gallery-grid" class="gallery-grid">
+        <figure class="gallery-item" data-category="heritage">
+          <img src="images/hampi.svg" alt="Hampi Heritage Ruins" />
+          <figcaption>Hampi Stone Chariot &amp; Gopuram — Karnataka</figcaption>
+        </figure>
+        <figure class="gallery-item" data-category="nature">
+          <img src="images/munnar.svg" alt="Munnar Tea Valleys" />
+          <figcaption>Munnar Misty Tea Hills — Kerala</figcaption>
+        </figure>
+        <figure class="gallery-item" data-category="beach">
+          <img src="images/andaman.svg" alt="Andaman Coral Shores" />
+          <figcaption>Havelock Lagoon &amp; Palms — Andaman</figcaption>
+        </figure>
+        <figure class="gallery-item" data-category="heritage">
+          <img src="images/hampi.svg" alt="Vijayanagara Sunset" />
+          <figcaption>Tungabhadra Sunset — Vijayanagara</figcaption>
+        </figure>
+        <figure class="gallery-item" data-category="nature">
+          <img src="images/munnar.svg" alt="Western Ghats" />
+          <figcaption>Western Ghats Emerald Ridge — Idukki</figcaption>
+        </figure>
+        <figure class="gallery-item" data-category="beach">
+          <img src="images/andaman.svg" alt="Radhanagar Coast" />
+          <figcaption>Radhanagar White Sands — Andaman</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Horizon India Explorer · Automated CI/CD Web App (Lab 7)</p>
+  </footer>
+
+  <script src="scripts/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="skyAndaman" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0c4a6e"/>
+      <stop offset="60%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#fde047"/>
+    </linearGradient>
+    <linearGradient id="seaAndaman" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="310" fill="url(#skyAndaman)"/>
+  <circle cx="640" cy="140" r="52" fill="#fef08a" opacity="0.95"/>
+  <rect y="300" width="800" height="120" fill="url(#seaAndaman)"/>
+  <path d="M0 390 Q240 360 520 395 T800 385 L800 500 L0 500 Z" fill="#fde68a"/>
+  <!-- Palm tree -->
+  <path d="M120 430 Q145 310 175 210" stroke="#451a03" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <path d="M175 210 Q110 190 75 230" stroke="#15803d" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <path d="M175 210 Q135 155 95 160" stroke="#16a34a" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <path d="M175 210 Q235 170 265 205" stroke="#15803d" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <path d="M175 210 Q220 225 245 265" stroke="#166534" stroke-width="11" fill="none" stroke-linecap="round"/>
+  <rect y="430" width="800" height="70" fill="#0f172a" opacity="0.72"/>
+  <text x="40" y="472" fill="#e0f2fe" font-family="system-ui, sans-serif" font-size="24" font-weight="700">ANDAMAN · HAVELOCK CORAL SHORES</text>
+</svg>
